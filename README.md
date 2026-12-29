@@ -1,19 +1,21 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="900" alt="Hi, I'm CacheTide — Ideas into code, a cat by my side." />
+  <img src="./assets/banner.svg" width="900" alt="Hi, I'm frostmoon-rui — Ideas into code, a cat by my side." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/frostmoon-rui"><img src="./assets/avatar.jpg" width="120" height="120" alt="CacheTide's avatar" /></a>
+  <a href="https://github.com/frostmoon-rui"><img src="./assets/avatar.jpg" width="120" height="120" alt="frostmoon-rui's avatar" /></a>
 </p>
 
-<h3 align="center">Hi, I'm CacheTide 🌙</h3>
+<h3 align="center">Hi, I'm frostmoon-rui 🌙</h3>
 
 <p align="center">
-  Numerical computing, algorithm implementation, and ongoing work on Python bots and automation tools.<br />
-  Exploring how mathematical models become code and how that code holds up in everyday use.
+  Numerical computing, algorithm implementation, hardware tinkering, and ongoing work on Python bots and Linux homelab tools.<br />
+  Exploring how mathematical models and embedded ideas become code that holds up in everyday use.
 </p>
 
 <p align="center">
+  <a href="https://frostmoonrui.com/">🌐 Website</a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/frostmoon-rui/gmn_bot">🐾 Lucky Cat</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/frostmoon-rui?tab=repositories">📦 My repositories</a>
@@ -25,13 +27,13 @@
 
 ### 🐾 Raising a little cat · gmn_bot
 
-[**Lucky Cat · Cat Butler**](https://github.com/frostmoon-rui/gmn_bot) is a QQ bot project under ongoing development.
+[**Lucky Cat · Cat Butler**](https://github.com/frostmoon-rui/gmn_bot) is a QQ bot project under ongoing development, paired with an optional standalone [**autonomy engine**](https://github.com/frostmoon-rui/gmn_bot_autonomy) and a [**Raspberry Pi CM4 Linux deployment hub**](https://github.com/frostmoon-rui/raspberry-pi-linux).
 
-- 🧠 Chat across multiple models, with priorities adjusted to their performance in use.
+- 🧠 Chat across multiple models, with priorities adjusted to their performance in use, plus bounded offline OCR and systemd-backed nightly reports.
 - 🌦️ Weather from multiple sources, maps, and travel information for everyday reminders.
 - 🍜 Local food discoveries, connected with [CacheTide](https://github.com/CacheTide)'s public food map.
-- 🐱 Stickers, video summaries and background research. Slow background jobs send one progress notice after 30 seconds.
-- 🎵 Official QQ Music links and labeled VIP previews, plus local vocals and accompaniment separation.
+- 🐱 Stickers, video summaries, and background research. Slow background jobs send one progress notice after 30 seconds.
+- 🎵 Official QQ Music links, labeled VIP previews, headless browser capture on Windows and Linux/ARM64, and local vocal/accompaniment separation.
 
 > One small thing done well at a time.
 
@@ -39,13 +41,18 @@
 
 | Project | What is available |
 | --- | --- |
-| [Lucky Cat](https://github.com/frostmoon-rui/gmn_bot) | QQ weather, maps, research, music requests and local vocal separation. |
-| [Astrofall Observatory](https://github.com/frostmoon-rui/astrofall-observatory) | An 80-room puzzle platformer with two endings, online co-op, and an endless runner. |
-| [Spleeter Local](https://github.com/frostmoon-rui/spleeter-local) · [Magic Eraser](https://github.com/frostmoon-rui/magic-eraser) | Local vocal separation and mask-based image repair. |
-| [GPS location assistant](https://github.com/frostmoon-rui/GPS-Elderly-Anti-Lost) · [Electrostatic Detection](https://github.com/frostmoon-rui/electrostatic-detection) · [Fire Rescue Vehicle](https://github.com/frostmoon-rui/fire-rescue-vehicle) | Historical App Inventor, Arduino/Mixly and ESP32-CAM project sources. |
-| [Active suspension research](https://frostmoonrui.com/en/notes/active-suspension-research/) | Public note on modeling, nominal backstepping and planned reinforcement-learning work. |
+| [Lucky Cat](https://github.com/frostmoon-rui/gmn_bot) · [GMN Bot Autonomy](https://github.com/frostmoon-rui/gmn_bot_autonomy) | QQ weather, maps, research, music requests, local vocal separation, offline OCR, and a zero-dependency SQLite autonomy engine. |
+| [Raspberry Pi Linux](https://github.com/frostmoon-rui/raspberry-pi-linux) | Headless 64-bit Debian 13 CM4 deployment hub pinning GMN Bot and the CM4 home bridge as submodules with systemd guards, Wi-Fi NapCat recovery, and media permission checks. |
+| [CM4 Xiaomi Home & Google Home](https://github.com/frostmoon-rui/cm4-mihome-google-home) | Passive 2 GB CM4 running Home Assistant 2026, `ha_xiaomi_home` (CN), and Cloudflare Tunnel to bridge domestic Xiaomi devices to Google Home. |
+| [IP2369 45 W Charger](https://github.com/frostmoon-rui/IP2369-45W) | KiCad 10 Rev 1.4 six-layer, single-side 57-part bidirectional USB-C charger PCB with production files, renders, and fabrication checks. |
+| [Xiaomi Pad 6S Pro Triple Boot](https://github.com/frostmoon-rui/sheng-triple-boot) | HyperOS, Windows ARM, and Ubuntu triple-boot display handoff patches, boot menu notes, and checksums. |
+| [Frostmoon Website](https://github.com/frostmoon-rui/frostmoonrui_website) | Four-language (`ZH / EN / RU / JA`) static notebook, project portfolio, Observatory playtest, and public food atlas on Cloudflare Workers. |
+| [Astrofall Observatory](https://github.com/frostmoon-rui/astrofall-observatory) | A 92-room browser puzzle platformer with two endings, online co-op, and an endless runner. |
+| [Spleeter Local](https://github.com/frostmoon-rui/spleeter-local) · [Magic Eraser](https://github.com/frostmoon-rui/magic-eraser) | Local vocal separation and mask-based Big LaMa image repair. |
+| [GPS location assistant](https://github.com/frostmoon-rui/GPS-Elderly-Anti-Lost) · [Electrostatic Detection](https://github.com/frostmoon-rui/electrostatic-detection) · [Fire Rescue Vehicle](https://github.com/frostmoon-rui/fire-rescue-vehicle) | Historical App Inventor, Arduino/Mixly, and ESP32-CAM project sources. |
+| [Active suspension research](https://frostmoonrui.com/en/notes/active-suspension-research/) | Public note on nonlinear modeling, nominal backstepping, and sampled adaptive threshold experiments. |
 
-The [four-language website](https://frostmoonrui.com/en/projects/) collects project links, and the [November update](https://frostmoonrui.com/en/notes/project-updates/) covers the latest changes.
+The [four-language website](https://frostmoonrui.com/en/projects/) collects all project notes and links, and [project updates](https://frostmoonrui.com/en/notes/project-updates/) summarizes the latest changes.
 
 ### 🧰 Tools and practice
 
