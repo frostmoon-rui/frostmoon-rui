@@ -41,7 +41,7 @@
 
 | Project | What is available |
 | --- | --- |
-| [Lucky Cat](https://github.com/frostmoon-rui/gmn_bot) · [GMN Bot Autonomy](https://github.com/frostmoon-rui/gmn_bot_autonomy) | QQ weather, maps, research, music requests, local vocal separation, offline OCR, and a zero-dependency SQLite autonomy engine. |
+| [Lucky Cat](https://github.com/frostmoon-rui/gmn_bot) · [GMN Bot Autonomy](https://github.com/frostmoon-rui/gmn_bot_autonomy) · [GMN Bot Apps](https://github.com/frostmoon-rui/gmn_bot_apps) | QQ weather, maps, research, music requests, local vocal separation, offline OCR, a zero-dependency SQLite autonomy engine, and cross-platform client/gateway design. |
 | [Raspberry Pi Linux](https://github.com/frostmoon-rui/raspberry-pi-linux) | Headless 64-bit Debian 13 CM4 deployment hub pinning GMN Bot and the CM4 home bridge as submodules with systemd guards, Wi-Fi NapCat recovery, and media permission checks. |
 | [CM4 Xiaomi Home & Google Home](https://github.com/frostmoon-rui/cm4-mihome-google-home) | Passive 2 GB CM4 running Home Assistant 2026, `ha_xiaomi_home` (CN), and Cloudflare Tunnel to bridge domestic Xiaomi devices to Google Home. |
 | [Pi XiaoAi Gemini Bridge](https://github.com/frostmoon-rui/pi-xiaoai-gemini) | Headless Raspberry Pi CM4 bridge connecting XiaoAi Pro (LX06) to the Gemini API via `xiaogpt` with direct pause interruption, filler-TTS skip, and offline backoff. |
